@@ -18,10 +18,11 @@ Orijinal sketchbook çizimlerinden üretilen sanat baskılarının (art print) s
 Projeyi yerel ortamınızda çalıştırmak için sırasıyla şu komutları uygulayın:
 
 ```bash
-git clone <GITHUB_REPO_LINKINIZ>
-cd <PROJE_KLASOR_ADI>
+git clone https://github.com/turkyaren/art-print-catalog
+cd art-print-catalog
 flutter pub get
 flutter run
+
 ```
 
 ## Ekran Görüntüleri
